@@ -1,0 +1,14 @@
+
+# SQLite database
+data/*.sqlite
+data/*.db
+
+# IDE
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Все Store
+Thumbs.db
